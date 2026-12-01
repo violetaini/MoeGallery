@@ -1,2 +1,2 @@
 -r requirements.in
-httpx2==2.16.0
+httpx2==2.16.2
